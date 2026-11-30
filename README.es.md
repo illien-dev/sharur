@@ -125,7 +125,7 @@ O hazlo a mano:
 
 ```bash
 mkdir -p ~/.claude/output-styles
-curl -fsSL https://raw.githubusercontent.com/ilien-dev/sharur/main/sharur.md -o ~/.claude/output-styles/sharur.md
+curl -fsSL https://raw.githubusercontent.com/illien-dev/sharur/main/sharur.md -o ~/.claude/output-styles/sharur.md
 ```
 
 Después elige Sharur en `/config`, en Output style.
